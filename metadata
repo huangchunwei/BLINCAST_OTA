@@ -1,0 +1,10 @@
+ota-property-files=payload_metadata.bin:4985:46788,payload.bin:4985:1089824055,payload_properties.txt:1089829098:177,apex_info.pb:2706:929,care_map.pb:3682:1256,metadata:69:717,metadata.pb:854:1804                        
+ota-required-cache=0
+ota-streaming-property-files=payload.bin:4985:1089824055,payload_properties.txt:1089829098:177,apex_info.pb:2706:929,care_map.pb:3682:1256,metadata:69:717,metadata.pb:854:1804                          
+ota-type=AB
+post-build=Blincast/TRNE8_1319D_Hybrid/TRNE8_1319D_Hybrid:14/UTT1.241206.001/251204175928:userdebug/release-keys
+post-build-incremental=251204175928
+post-sdk-level=34
+post-security-patch-level=2025-11-01
+post-timestamp=1764842387
+pre-device=TRNE8_1319D_Hybrid
